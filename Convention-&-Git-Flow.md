@@ -69,16 +69,16 @@ git branch -d 브랜치이름
     # 현재 브랜치 확인 (별표 붙어있는 것)
     git branch
     
-    # 1. 현재 브랜치가 dev인 경우, 바로 feat 생성 
+    # 1. 현재 브랜치가 develop인 경우, feat 브랜치 분기
     git branch feat-admin-page
 
-    # 2. 현재 브랜치가 dev가 아닌 경우, 일단 dev로 전환한 후 feat 만듦.
-    git checkout dev
+    # 2. 현재 브랜치가 develop가 아닌 경우, develop로 checkout 후 feat 브랜치 분기
+    git checkout develop
     git branch feat-admin-page
     ```
     
 
-3. feat 브랜치에서 개발 진행 (로컬)
+3. ❗️feat 브랜치에서 개발 진행
     
     ```bash
     # 현재 브랜치 확인 (별표 붙어있는 것)
@@ -86,7 +86,7 @@ git branch -d 브랜치이름
     
     # 1. 현재 브랜치가 feat-admin-page인 경우, 해당 브랜치에서 개발 진행
     
-    # 2. 현재 브랜치가 feat-admin-page가 아닌 경우, 일단 feat-admin-page로 전환한 후 개발함
+    # 2. 현재 브랜치가 feat-admin-page가 아닌 경우, feat-admin-page로 checkout 후 개발 진행
     git checkout feat-admin-page
     ```
     
@@ -94,7 +94,7 @@ git branch -d 브랜치이름
 1. feat 브랜치에서 개발 완료 -> develop 브랜치 pull 받아서 conflict 확인
     
     ```bash
-    # 1. develop 브랜치 pull 받아오기
+    # 1. push 전 develop 브랜치 pull 받아오기
     git pull origin develop
     
     # 2. 변경 사항이 없거나 conflict가 발생하지 않는 경우 바로 push
