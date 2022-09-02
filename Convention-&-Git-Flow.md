@@ -2,6 +2,12 @@
 
 [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
+<br />
+
+> ❗️ commit message는 되도록이면 본문을 포함하여 작업 내용을 구체화 시켜서 작성
+
+<br />
+
 - `feat` : 새로운 기능 추가
 - `fix` : 버그 수정
 - `style` : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
